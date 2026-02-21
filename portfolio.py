@@ -1270,7 +1270,7 @@ def build_portfolio():
         ["Term 3", "Graph Machine Learning", "GNN conflict prediction prototype"],
         ["Thesis", "Constrained generation", "Published research + open-source toolkit"],
     ]
-    tl = Table(timeline_data, colWidths=[20 * mm, 65 * mm, 60 * mm])
+    tl = Table(timeline_data, colWidths=[22 * mm, 78 * mm, 70 * mm])
     tl.setStyle(TableStyle([
         ("FONTNAME", (0, 0), (-1, 0), HEADING_FONT_BOLD),
         ("FONTNAME", (0, 1), (-1, -1), BODY_FONT),
